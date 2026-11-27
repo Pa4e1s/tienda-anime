@@ -1,0 +1,40 @@
+/* Fuente general */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #eaeff2; /* gris azulado más suave */
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* Secciones */
+.container {
+  background-color: #fdfdfd;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+/* Cards uniformes y más compactas */
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  min-height: 380px; /* altura mínima más baja */
+}
+.card img {
+  width: 100%;         /* ocupa todo el ancho */
+  max-height: 220px;   /* más pequeñas que antes */
+  object-fit: contain; /* mantiene proporción original sin recortar */
+}
+.card-title {
+  color: #2c3e50;
+}
+
+/* Botones */
+.btn-success {
+  background-color: #2ecc71;
+  border: none;
+}
+.btn-success:hover {
+  background-color: #27ae60;
+}
